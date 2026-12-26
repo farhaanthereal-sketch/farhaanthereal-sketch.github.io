@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaik Farhaan | Cybersecurity & Python Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 24px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b0f17;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #f8fafc;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: #f8fafc;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .card a {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      font-size: 0.88rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Cybersecurity &amp; SOC Lab Portfolio</span>
+      <h1>Shaik Farhaan</h1>
+      <p class="subtitle">
+        BCA student at Rao's Degree College (Vikrama Simhapuri University) building
+        blue-team detection labs, log analyzers, and Python security tools.
+        Targeting MS in Cybersecurity for Fall 2028.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="https://github.com/farhaanthereal-sketch" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn" href="mailto:farhaanthereal@gmail.com">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>SOC Log Alert Detector</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Windows Logs</span>
+            <span class="tag">Threat Detection</span>
+          </div>
+          <p>
+            Python-based Windows authentication log analyzer built to parse event logs
+            and automatically flag repeated failed login attempts and brute-force patterns.
+          </p>
+          <a href="https://github.com/farhaanthereal-sketch/soc-log-alert-detector" target="_blank" rel="noopener">View Repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>Virtualized Wazuh SIEM &amp; Sysmon Lab</h3>
+          <div class="tags">
+            <span class="tag">Wazuh</span>
+            <span class="tag">Sysmon</span>
+            <span class="tag">VirtualBox</span>
+            <span class="tag">Kali Linux</span>
+          </div>
+          <p>
+            Multi-VM SOC home lab integrating Ubuntu, Windows 10, and Kali Linux to simulate
+            brute-force attacks and document Event ID 4625 and Wazuh rule 60122 alerts.
+          </p>
+          <a href="https://github.com/farhaanthereal-sketch" target="_blank" rel="noopener">Explore Lab Docs →</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-wrap">
+        <span class="skill">Python</span>
+        <span class="skill">C</span>
+        <span class="skill">Java</span>
+        <span class="skill">SQL / DBMS</span>
+        <span class="skill">Wazuh SIEM</span>
+        <span class="skill">Sysmon</span>
+        <span class="skill">Oracle VirtualBox</span>
+        <span class="skill">Linux (Ubuntu &amp; Kali)</span>
+        <span class="skill">Git &amp; GitHub</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Certifications</h2>
+      <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Rao's Degree College, Vikrama Simhapuri University &bull; 2025 – 2028</p>
+        <div class="tags">
+          <span class="tag">Coursera: Python Automation</span>
+          <span class="tag">In Progress: Security+ Prep</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Shaik Farhaan &bull; Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
